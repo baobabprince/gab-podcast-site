@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ep001",
+    "title": "The Whispering Gallery",
+    "description": "An episode exploring a mysterious, unseen artwork said to reside in a forgotten corner of the British Museum, capable of whispering secrets to those who listen closely.",
+    "artwork_type": "fictional",
+    "artwork_details": "A vast, circular chamber with intricate carvings on the walls, depicting scenes of ancient knowledge and forgotten languages. In the center, a pedestal holds an invisible, pulsating orb of pure thought.",
+    "audio_url": "https://example.com/audio/ep001.mp3",
+    "transcript_path": "/transcripts/ep001.txt",
+    "image_prompts": [
+      "A highly detailed, photorealistic rendering of \"A vast, circular chamber with intricate carvings on the walls, depicting scenes of ancient knowledge and forgotten languages. In the center, a pedestal holds an invisible, pulsating orb of pure thought.\" in a classical oil painting style.",
+      "An abstract, minimalist interpretation of \"A vast, circular chamber with intricate carvings on the walls, depicting scenes of ancient knowledge and forgotten languages. In the center, a pedestal holds an invisible, pulsating orb of pure thought.\" with vibrant colors and geometric shapes.",
+      "A dark, moody, and atmospheric digital painting of \"A vast, circular chamber with intricate carvings on the walls, depicting scenes of ancient knowledge and forgotten languages. In the center, a pedestal holds an invisible, pulsating orb of pure thought.\" with a focus on dramatic lighting.",
+      "A whimsical, cartoon-like illustration of \"A vast, circular chamber with intricate carvings on the walls, depicting scenes of ancient knowledge and forgotten languages. In the center, a pedestal holds an invisible, pulsating orb of pure thought.\" with exaggerated features and bright, cheerful tones."
+    ]
+  },
+  {
+    "id": "ep002",
+    "title": "The Automated Podcast",
+    "description": "An episode exploring the future of podcasting with AI.",
+    "artwork_type": "fictional",
+    "artwork_details": "A robot recording a podcast in a futuristic studio.",
+    "audio_url": "https://example.com/audio/ep002.mp3",
+    "transcript_path": "/transcripts/ep002.txt",
+    "image_prompts": [
+      "A highly detailed, photorealistic rendering of \"A robot recording a podcast in a futuristic studio.\" in a classical oil painting style.",
+      "An abstract, minimalist interpretation of \"A robot recording a podcast in a futuristic studio.\" with vibrant colors and geometric shapes.",
+      "A dark, moody, and atmospheric digital painting of \"A robot recording a podcast in a futuristic studio.\" with a focus on dramatic lighting.",
+      "A whimsical, cartoon-like illustration of \"A robot recording a podcast in a futuristic studio.\" with exaggerated features and bright, cheerful tones."
+    ]
+  }
+]
